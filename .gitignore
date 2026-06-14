@@ -1,0 +1,17 @@
+# Flutter
+pokemon_explorer_app/.dart_tool/
+pokemon_explorer_app/build/
+
+# Express
+pokemon-explorer-backend/node_modules/
+pokemon-explorer-backend/dist/
+
+# Env
+**/.env
+**/.env.*
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
